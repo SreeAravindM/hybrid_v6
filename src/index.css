@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 40% 16%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 40% 16%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 40% 16%;
+
+    --primary: 209 72% 39%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 200 80% 94%;
+    --secondary-foreground: 222 40% 16%;
+
+    --muted: 200 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 200 80% 94%;
+    --accent-foreground: 222 40% 16%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 197 76% 88%;
+    --input: 197 76% 88%;
+    --ring: 209 72% 39%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 222 40% 16%;
+    --sidebar-primary: 209 72% 39%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 200 80% 94%;
+    --sidebar-accent-foreground: 222 40% 16%;
+    --sidebar-border: 197 76% 88%;
+    --sidebar-ring: 209 72% 39%;
+
+    /* Cloud Cadi specific tokens */
+    --navy: 224 50% 27%;
+    --cloud-blue: 209 72% 39%;
+    --cloud-light: 200 80% 94%;
+    --cloud-border: 197 76% 88%;
+    --success: 145 63% 42%;
+    --warning: 38 92% 50%;
+    --info: 209 72% 39%;
+
+    /* Chart blue palette (monochromatic) */
+    --chart-1: 224 50% 27%;
+    --chart-2: 209 72% 39%;
+    --chart-3: 211 70% 50%;
+    --chart-4: 209 80% 62%;
+    --chart-5: 207 85% 75%;
+    --chart-6: 200 80% 86%;
+    --chart-7: 200 80% 94%;
+  }
+
+  .dark {
+    --background: 222 40% 8%;
+    --foreground: 210 40% 98%;
+    --card: 222 40% 11%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222 40% 11%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 209 72% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+    --accent: 217 33% 17%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 209 72% 50%;
+    --navy: 224 50% 70%;
+    --cloud-blue: 209 72% 50%;
+    --cloud-light: 217 33% 17%;
+    --cloud-border: 217 33% 22%;
+    --success: 145 63% 42%;
+    --warning: 38 92% 50%;
+    --info: 209 72% 50%;
+
+    /* Chart blue palette (monochromatic) */
+    --chart-1: 209 80% 75%;
+    --chart-2: 209 72% 60%;
+    --chart-3: 211 70% 50%;
+    --chart-4: 209 72% 42%;
+    --chart-5: 224 50% 35%;
+    --chart-6: 224 50% 27%;
+    --chart-7: 217 33% 22%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-rubik;
+  }
+}
